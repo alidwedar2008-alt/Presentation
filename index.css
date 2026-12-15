@@ -1,0 +1,659 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    margin: 0;
+    padding: 10px;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+}
+
+/* التنسيق العام لجميع الشرائح */
+.slide {
+    display: flex;
+    background-color: #262626;
+    border: 1px solid #c9a646;
+    border-radius: 10px;
+    margin: 10px 0 18px;
+    padding: 15px;
+    min-height: 390px;
+    overflow: hidden;
+}
+
+/* الغلاف */
+.cover_slide {
+    min-height: 680px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #1b1b1b;
+}
+
+.cover_content {
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.cover_kicker {
+    color: #ffffff;
+    font-size: 32px;
+    margin: 0 0 20px;
+}
+
+.cover_title {
+    color: #d4af37;
+    font-size: 100px;
+    margin: 10px 0;
+}
+
+.gold_line {
+    width: 240px;
+    height: 4px;
+    background-color: #c9a646;
+    margin: 25px auto;
+}
+
+.cover_author {
+    color: #ffffff;
+    font-size: 80px;
+    margin-top: 45px;
+}
+
+/* المقدمة ومفهوم إدارة الأزمات */
+.slide_1_1 {
+    width: 30%;
+    padding: 10px;
+    text-align: center;
+    margin: auto;
+}
+
+.name_slide_1 {
+    font-size: 80px;
+    padding: 10px;
+    text-align: center;
+    color: #d4af37;
+}
+
+.slide_1_2 {
+    width: 70%;
+    padding: 10px;
+    text-align: center;
+}
+
+.h_div_1,
+.h_div_2 {
+    background-color: #c9a646;
+    color: #111111;
+    text-align: center;
+    padding: 10px;
+    border-radius: 3px;
+    font-size: 36px;
+}
+
+.p_div_1,
+.p_div_2 {
+    color: #ffffff;
+    text-align: right;
+    padding: 0 30px;
+    font-size: 25px;
+    line-height: 1.8;
+}
+
+/* أمثلة على الأزمات */
+.slide_2_1 {
+    width: 30%;
+    padding: 10px;
+    text-align: center;
+    margin: auto;
+}
+
+.name_slide_2 {
+    font-size: 80px;
+    padding: 10px;
+    text-align: center;
+    color: #d4af37;
+}
+
+.slide_2_2 {
+    width: 70%;
+    padding: 10px;
+    text-align: center;
+    margin: auto;
+}
+
+.crisis_list {
+    padding: 10px;
+    margin: 0;
+}
+
+.li_ul_1 {
+    background-color: #c9a646;
+    color: #111111;
+    padding: 18px 12px;
+    margin: 12px;
+    border-radius: 3px;
+    font-size: 32px;
+    list-style-type: none;
+}
+
+/* شرائح مراحل إدارة الأزمة: كل مرحلة في شريحة مستقلة */
+.stage_slide {
+    align-items: center;
+    min-height: 480px;
+    gap: 25px;
+}
+
+.stage_text {
+    width: 100%;
+    padding: 25px;
+    margin: auto;
+}
+
+.stage_number {
+    color: #c9a646;
+    font-size: 25px;
+    margin: 0 0 12px;
+}
+
+.stage_title {
+    color: #d4af37;
+    font-size: 58px;
+    line-height: 1.4;
+    margin: 0 0 25px;
+}
+
+.stage_description {
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1.9;
+    text-align: right;
+}
+
+/* كيفية تطوير مهارة إدارة الأزمة */
+.slide_4 {
+    display: block;
+    min-height: 390px;
+    padding: 30px;
+}
+
+.full_slide_title {
+    color: #d4af37;
+    font-size: 58px;
+    text-align: center;
+    margin: 15px 0 55px;
+}
+
+.development_flow {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 15px;
+    direction: rtl;
+}
+
+.development_box {
+    width: 25%;
+    min-height: 170px;
+    background-color: #c9a646;
+    color: #111111;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 18px;
+}
+
+.development_box p {
+    font-size: 27px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.flow_arrow {
+    color: #d4af37;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+/* الخاتمة */
+.slide_5_1 {
+    width: 45%;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+.slide_5_2 {
+    width: 55%;
+    padding: 24px;
+    margin: auto;
+}
+
+.name_slide_5 {
+    color: #d4af37;
+    font-size: 75px;
+    text-align: center;
+}
+
+.p_div_5 {
+    color: #ffffff;
+    font-size: 27px;
+    line-height: 1.9;
+    text-align: right;
+    padding: 0 15px;
+}
+
+/* الشاشات الصغيرة */
+@media (max-width: 800px) {
+    .slide {
+        flex-direction: column;
+    }
+
+    .slide_1_1,
+    .slide_1_2,
+    .slide_2_1,
+    .slide_2_2,
+    .stage_text,
+    .stages_intro_text_side,
+    .stages_intro_image,
+    .slide_5_1,
+    .slide_5_2,
+    .slide_5_1,
+    .slide_5_2 {
+        width: 100%;
+    }
+    
+    .name_slide_1,
+    .name_slide_2 {
+        font-size: 48px;
+    }
+
+    .p_div_1,
+    .p_div_2,
+    .p_div_5 {
+        font-size: 19px;
+        padding: 0 10px;
+    }
+
+    .stage_title {
+        font-size: 40px;
+    }
+
+    .stage_description {
+        font-size: 22px;
+    }
+
+    .development_flow {
+        flex-direction: column;
+    }
+
+    .development_box {
+        width: 90%;
+    }
+
+    .flow_arrow {
+        transform: rotate(90deg);
+    }
+
+    .cover_title {
+        font-size: 60px;
+    }
+}
+
+
+/* شريحة تمهيد مراحل إدارة الأزمات */
+.stages_intro {
+    align-items: center;
+    gap: 25px;
+    min-height: 480px;
+}
+
+.stages_intro_text_side {
+    width: 72%;
+    padding: 22px;
+    margin: auto;
+}
+
+.stages_intro_title {
+    color: #d4af37;
+    font-size: 58px;
+    line-height: 1.4;
+    margin: 0 0 22px;
+}
+
+.stages_intro_description {
+    color: #ffffff;
+    font-size: 28px;
+    line-height: 1.9;
+    text-align: right;
+    margin: 0;
+}
+
+.stages_intro_image {
+    width: 28%;
+    min-width: 180px;
+    height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: transparent;
+}
+
+.stages_intro_image img,
+.slide_5_1 img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    object-position: center;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* صورة الخاتمة */
+.slide_5_1 {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.slide_5_2 {
+    width: 60%;
+}
+
+/* شريحة المراجع */
+.references_slide {
+    display: block;
+    padding: 28px 34px;
+    min-height: 560px;
+}
+
+.references_heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.references_title {
+    color: #d4af37;
+    font-size: 58px;
+    margin: 8px 0 12px;
+}
+
+.references_intro {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.references_list {
+    display: flex;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.reference_item {
+    background-color: #1d1d1d;
+    border-right: 4px solid #c9a646;
+    border-radius: 7px;
+    padding: 14px 18px;
+}
+
+.reference_item h3 {
+    color: #d4af37;
+    font-size: 21px;
+    margin: 0 0 8px;
+}
+
+.reference_item p {
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0 0 8px;
+}
+
+.reference_item a {
+    color: #e7c96b;
+    font-size: 16px;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+    bottom: 10px;
+}
+
+.ai_disclosure {
+    border: 1px solid #c9a646;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-top: 22px;
+    background-color: #202020;
+}
+
+.ai_disclosure h3 {
+    color: #d4af37;
+    margin: 0 0 7px;
+    font-size: 21px;
+}
+
+.ai_disclosure p {
+    color: #ffffff;
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .stages_intro_text_side,
+    .stages_intro_image,
+    .slide_5_1,
+    .slide_5_2 {
+        width: 100%;
+    }
+
+    .stages_intro_image {
+        min-width: 0;
+        height: auto;
+    }
+
+    .stages_intro_image {
+        height: auto;
+    }
+
+    .stages_intro_image img,
+    .slide_5_1 img {
+        max-height: 300px;
+    }
+
+    .stages_intro_title,
+    .references_title {
+        font-size: 42px;
+    }
+
+    .stages_intro_description {
+        font-size: 21px;
+    }
+
+    .references_list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* أيقونات مراحل إدارة الأزمات - صور شفافة بلا خلفية أو كتابة */
+.stage_slide {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    min-height: 480px;
+    direction: rtl;
+}
+
+.stage_text {
+    width: 72%;
+    padding: 25px;
+    margin: auto;
+    text-align: right;
+}
+
+.stage_icon {
+    width: 28%;
+    min-width: 180px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    padding: 18px;
+    background: #1b1b1b;
+    border: 2px solid #c9a646;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.stage_icon img {
+    display: block;
+    width: 100%;
+    max-width: 270px;
+    max-height: 270px;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    filter: drop-shadow(0 5px 10px rgba(201, 166, 70, 0.16));
+}
+
+@media (max-width: 800px) {
+    .stage_slide {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .stage_text,
+    .stage_icon {
+        width: 100%;
+    }
+
+    .stage_icon {
+        min-width: 0;
+        min-height: 180px;
+        width: 100%;
+    }
+
+    .stage_icon img {
+        max-width: 190px;
+        max-height: 190px;
+    }
+}
+
+
+/* صورة تمهيد المراحل: نفس حاوية الأيقونات في سلايدات المراحل */
+.stages_intro {
+    min-height: 480px;
+    align-items: center;
+    gap: 25px;
+}
+
+.stages_intro_text_side {
+    width: 72%;
+}
+
+.stages_intro_image,
+.stages_intro .stage_icon.stages_intro_image {
+    width: 28%;
+    min-width: 180px;
+    min-height: 300px;
+    height: auto;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: #1b1b1b;
+    border: 2px solid #c9a646;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.stages_intro_image img {
+    display: block;
+    width: 100%;
+    max-width: 270px;
+    max-height: 270px;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+@media (max-width: 800px) {
+    .stages_intro_image,
+    .stages_intro .stage_icon.stages_intro_image {
+        width: 100%;
+        min-width: 0;
+        min-height: 180px;
+    }
+}
+
+
+/* صورة الخاتمة: بطاقة بنفس إطار وخلفية صور المراحل */
+.slide_5_1 {
+    width: 45%;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background-color: #1b1b1b;
+    border: 2px solid #c9a646;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    margin: 12px;
+    box-sizing: border-box;
+}
+
+.slide_5_1 img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    max-height: 350px;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+@media (max-width: 800px) {
+    .slide_5_1 {
+        width: 100%;
+        min-height: 220px;
+        margin: 8px 0;
+    }
+}
+
