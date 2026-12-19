@@ -657,3 +657,11 @@ body {
     }
 }
 
+.Ai_note {
+    padding: 10px;
+    margin: 0;
+    background-color: #c9a646;
+    color: #111111;
+    border-radius: 3px;
+    font-size: 32px;
+    list-style-type: none;
